@@ -1,0 +1,25 @@
+name: 产品任务
+description: 跟踪一项产品调研、设计或打样工作
+title: "[品牌/产品] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 目标与背景
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 完成标准
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: 负责人
+  - type: input
+    id: due
+    attributes:
+      label: 截止日期
+      placeholder: YYYY-MM-DD
